@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NGO Website</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">HopeForAll</div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#volunteer">Volunteer</a></li>
+            </ul>
+            <div class="hamburger" onclick="toggleMenu()">☰</div>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="home">
+        <div class="slideshow-container" id="slideshow">
+            <div class="overlay">
+                <h1>Welcome to HopeForAll</h1>
+                <p>Empowering communities, one step at a time.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <img
+                src="https://www.wfp.org/sites/default/files/images/WF1603550%20BGD_20220625_WFP_Sayed-Asif-Mahmud__DSC2266.JPG">
+        </div>
+        <div class="right-side">
+            <h2>About Us</h2>
+            <p>
+                At HopeForAll, we believe in creating a world where everyone has access to basic rights, dignity, and
+                opportunities.
+                We work hand-in-hand with local communities, volunteers, and partners to address critical social issues
+                and
+                promote sustainable development. Whether it’s supporting children’s education, organizing health camps,
+                empowering women, or providing disaster relief, our goal is simple: to make a lasting impact, one life
+                at a
+                time.
+
+                We are a non-profit, non-political, and non-religious organization registered under [mention act if
+                applicable], and driven entirely by compassion, transparency, and accountability.
+
+                Join us on our journey to build a better future—for everyone.
+            </p>
+        </div>
+    </section>
+
+    <!-- Volunteer Form -->
+    <section id="volunteer" class="volunteer">
+        <div class="volunteer-box">
+            <h2>Become a Volunteer</h2>
+            <form id="volunteerForm" onsubmit="return validateForm()">
+                <input type="text" id="name" placeholder="Full Name" required />
+                <input type="email" id="email" placeholder="Email" required />
+                <textarea id="message" placeholder="Why do you want to volunteer?" required></textarea>
+                <button type="submit">Submit</button>
+            </form>
+            <p id="formMsg"></p>
+        </div>
+    </section>
+
+
+    <footer>
+        <p>© 2025 HopeForAll NGO | All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
